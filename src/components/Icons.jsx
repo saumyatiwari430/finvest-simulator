@@ -1,0 +1,38 @@
+import React from 'react';
+import {
+  TrendingUp,
+  Sun,
+  Moon,
+  Download,
+  Wallet,
+  ArrowUpRight,
+  PieChart,
+  Sparkles,
+  Plus,
+  Trash2,
+  Search,
+  ArrowRightCircle,
+  Trophy,
+  AlertCircle,
+  ShieldCheck,
+  FileSpreadsheet,
+} from 'lucide-react';
+
+export {
+  TrendingUp,
+  Sun,
+  Moon,
+  Download,
+  Wallet,
+  ArrowUpRight,
+  PieChart,
+  Sparkles,
+  Plus,
+  Trash2,
+  Search,
+  ArrowRightCircle,
+  Trophy,
+  AlertCircle,
+  ShieldCheck,
+  FileSpreadsheet,
+};

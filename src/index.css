@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    margin: 0;
+    font-family: 'Inter', 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
+    font-size: 16px;
+    line-height: 1.55;
+    letter-spacing: 0.015em;
+    word-spacing: 0.05em;
+    font-kerning: normal;
+    font-synthesis-weight: auto;
+    font-synthesis-style: none;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  th {
+    letter-spacing: 0.03em;
+    word-spacing: 0.07em;
+  }
+
+  strong,
+  b,
+  th,
+  .font-semibold,
+  .font-bold,
+  .font-extrabold {
+    letter-spacing: 0.035em;
+    word-spacing: 0.07em;
+  }
+
+  th {
+    font-weight: 700;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.025em;
+  }
+}
+
+.why-return-box {
+  font-size: 13px;
+  line-height: 1.55;
+  letter-spacing: 0.02em;
+  word-spacing: 0.07em;
+  padding: 12px 16px;
+  font-variant-numeric: tabular-nums;
+}
+
+.why-return-box .label {
+  font-weight: 700;
+  letter-spacing: 0.035em;
+  margin-right: 6px;
+}
+
+input[type='range'] {
+  accent-color: #0f766e;
+}
+
+.dark input[type='range'] {
+  accent-color: #14b8a6;
+}
